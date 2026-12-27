@@ -1,0 +1,14 @@
+__include: luna_pinyin.schema:/
+
+schema:
+  schema_id: pinyin
+  name: 英鍵拼音
+
+__patch:
+  schema/dependencies: null
+  engine/translators:
+    - punct_translator
+    - table_translator@custom_phrase
+    - script_translator
+  recognizer/patterns/reverse_lookup: null
+  reverse_lookup: null

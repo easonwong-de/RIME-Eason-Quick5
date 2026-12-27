@@ -1,0 +1,17 @@
+__include: pinyin.schema:/
+
+schema:
+  schema_id: pinyinde
+  name: 德鍵拼音
+
+translator:
+  prism: pinyinde
+
+punctuator:
+  import_preset: symbolsde
+
+__patch:
+  speller/algebra/+:
+    - xlit/yz/zy/
+  translator/preedit_format/+:
+    - xlit/yz/zy/

@@ -22,7 +22,13 @@ This installs all required upstream dependencies alongside this recipe:
 - [rime-essay](https://github.com/rime/rime-essay) (Standard Chinese phrase language model)
 - [rime-dict](https://github.com/Iorest/rime-dict) (Extended Chinese phrase dictionary)
 
-After installation, launch RIME’s settings menu (or trigger your frontend's deployment) to apply the configuration.
+### Add Pinyin input
+
+```bash
+bash rime-install luna-pinyin easonwong-de/rime-eason-quick5:pinyin
+```
+
+Redeploy RIME. Press `F4` to select `英鍵拼音` (US) or `德鍵拼音` (QWERTZ).
 
 ## Features
 
