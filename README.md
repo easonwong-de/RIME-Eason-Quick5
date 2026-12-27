@@ -10,10 +10,16 @@ This configuration enables **continuous Quick5 typing** (“速成連打”), al
 
 Recipe: ℞ **easonwong-de/rime-eason-quick5**
 
-Install this recipe and its dependencies using [plum](https://github.com/rime/plum) (`rime-install`):
+For [Plum](https://github.com/rime/plum) installed in `~/plum`, add this alias to `~/.zshrc` or `~/.bashrc`.
 
 ```bash
-bash rime-install cangjie essay Iorest/rime-dict easonwong-de/rime-eason-quick5:install
+alias rime-install='bash "$HOME/plum/rime-install"'
+```
+
+Open a new shell and install Quick5.
+
+```bash
+rime-install cangjie essay Iorest/rime-dict easonwong-de/rime-eason-quick5:install
 ```
 
 This installs all required upstream dependencies alongside this recipe:
@@ -22,13 +28,16 @@ This installs all required upstream dependencies alongside this recipe:
 - [rime-essay](https://github.com/rime/rime-essay) (Standard Chinese phrase language model)
 - [rime-dict](https://github.com/Iorest/rime-dict) (Extended Chinese phrase dictionary)
 
-### Add Pinyin input
+<details>
+<summary>Add Pinyin input</summary>
 
 ```bash
-bash rime-install luna-pinyin easonwong-de/rime-eason-quick5:pinyin
+rime-install luna-pinyin easonwong-de/rime-eason-quick5:pinyin
 ```
 
-Redeploy RIME. Press `F4` to select `英鍵拼音` (US) or `德鍵拼音` (QWERTZ).
+Redeploy RIME and press `F4` to select Pinyin IME.
+
+</details>
 
 ## Features
 
@@ -56,9 +65,9 @@ Redeploy RIME. Press `F4` to select `英鍵拼音` (US) or `德鍵拼音` (QWERT
   Single-letter Cangjie radical emojis work out of the box. To enable full keyword suggestions:
 
   ```bash
-  bash rime-install emoji
-  bash rime-install emoji:customize:schema=quick5
-  bash rime-install emoji:customize:schema=quick5de
+  rime-install emoji
+  rime-install emoji:customize:schema=quick5
+  rime-install emoji:customize:schema=quick5de
   ```
 
   <img width="50%" src="./assets/screenshot_5.png">
