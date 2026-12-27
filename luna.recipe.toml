@@ -1,0 +1,6 @@
+[recipe]
+name = "Luna Pinyin"
+source = "rime/rime-luna-pinyin"
+
+[install]
+source = ["luna_pinyin.schema.yaml", "luna_pinyin.dict.yaml", "pinyin.yaml"]

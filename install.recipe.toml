@@ -1,0 +1,20 @@
+[recipe]
+name = "Quick5"
+description = "Quick5 with extended dictionaries for US and German keyboards"
+dependencies = ["cangjie", "essay", "Iorest/rime-dict"]
+
+[install]
+source = [
+  "default.yaml",
+  "key_bindings.yaml",
+  "quick5*.schema.yaml",
+  "*.dict.yaml",
+  "symbols.yaml",
+  "symbolsde.yaml",
+  "squirrel.custom.yaml",
+  "weasel.custom.yaml",
+]
+assets = ["opencc/emoji_eason.*"]
+
+[[steps]]
+add = ["quick5", "quick5de"]

@@ -1,0 +1,14 @@
+[recipe]
+name = "Pinyin"
+description = "Luna Pinyin for US and German keyboards"
+dependencies = [":luna"]
+
+[install]
+source = [
+  "symbolsde.yaml",
+  "pinyin.schema.yaml",
+  "pinyinde.schema.yaml",
+]
+
+[[steps]]
+add = ["pinyin", "pinyinde"]

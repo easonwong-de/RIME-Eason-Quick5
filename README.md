@@ -10,16 +10,10 @@ This configuration enables **continuous Quick5 typing** (“速成連打”), al
 
 Recipe: ℞ **easonwong-de/rime-eason-quick5**
 
-For [Plum](https://github.com/rime/plum) installed in `~/plum`, add this alias to `~/.zshrc` or `~/.bashrc`.
+Install Quick5 and its dependencies with [Plum](https://github.com/rime/plum).
 
 ```bash
-alias rime-install='bash "$HOME/plum/rime-install"'
-```
-
-Open a new shell and install Quick5.
-
-```bash
-rime-install cangjie essay Iorest/rime-dict easonwong-de/rime-eason-quick5:install
+rime install --frontend auto easonwong-de/rime-eason-quick5:install
 ```
 
 This installs all required upstream dependencies alongside this recipe:
@@ -32,7 +26,7 @@ This installs all required upstream dependencies alongside this recipe:
 <summary>Add Pinyin input</summary>
 
 ```bash
-rime-install luna-pinyin easonwong-de/rime-eason-quick5:pinyin
+rime install --frontend auto easonwong-de/rime-eason-quick5:pinyin
 ```
 
 Redeploy RIME and press `F4` to select Pinyin IME.
@@ -65,9 +59,9 @@ Redeploy RIME and press `F4` to select Pinyin IME.
   Single-letter Cangjie radical emojis work out of the box. To enable full keyword suggestions:
 
   ```bash
-  rime-install emoji
-  rime-install emoji:customize:schema=quick5
-  rime-install emoji:customize:schema=quick5de
+  rime install --frontend auto emoji
+  rime install --frontend auto emoji:customize schema=quick5
+  rime install --frontend auto emoji:customize schema=quick5de
   ```
 
   <img width="50%" src="./assets/screenshot_5.png">
