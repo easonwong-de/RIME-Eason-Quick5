@@ -4,6 +4,30 @@ schema:
   schema_id: pinyin
   name: 英鍵拼音
 
+switches:
+  - options: [zh_trad, simplification, japan_shinjitai]
+    states: [傳統漢字, 规范汉字, 日本新字]
+  - name: emoji_suggestion
+    reset: 1
+    states: ["🈚︎", "🈶️"]
+
+engine:
+  filters:
+    - simplifier
+    - simplifier@emoji_suggestion
+    - simplifier@japan_shinjitai
+    - uniquifier
+
+emoji_suggestion:
+  opencc_config: emoji.json
+  option_name: emoji_suggestion
+  tips: none
+  inherit_comment: false
+
+japan_shinjitai:
+  opencc_config: t2jp.json
+  option_name: japan_shinjitai
+
 __patch:
   schema/dependencies: null
   engine/translators:

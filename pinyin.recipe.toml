@@ -1,7 +1,7 @@
 [recipe]
 name = "Pinyin"
 description = "Luna Pinyin for US and German keyboards"
-dependencies = [":luna"]
+dependencies = [":luna", "emoji"]
 
 [install]
 source = [

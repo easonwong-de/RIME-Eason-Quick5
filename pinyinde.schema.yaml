@@ -11,6 +11,11 @@ punctuator:
   import_preset: symbolsde
 
 __patch:
+  engine/processors/@1: key_binder
+  engine/processors/@2: recognizer
+  key_binder/bindings/+:
+    - { when: always, accept: Shift+Y, send: Shift+Z }
+    - { when: always, accept: Shift+Z, send: Shift+Y }
   speller/algebra/+:
     - xlit/yz/zy/
   translator/preedit_format/+:
